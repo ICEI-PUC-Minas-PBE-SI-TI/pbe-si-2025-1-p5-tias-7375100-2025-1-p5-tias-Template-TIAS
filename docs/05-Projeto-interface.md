@@ -6,7 +6,7 @@
 Visão geral da interação do usuário pelas telas do sistema e protótipo interativo das telas com as funcionalidades que fazem parte do sistema (wireframes).
 <a href="02-Especificacao.md"> Especificação do projeto</a></span>.
 
- ## User flow
+## User flow
 ![Fluxo 1](images/userflow-1.png)
 ![Fluxo 2](images/userflow-2.png)
 
