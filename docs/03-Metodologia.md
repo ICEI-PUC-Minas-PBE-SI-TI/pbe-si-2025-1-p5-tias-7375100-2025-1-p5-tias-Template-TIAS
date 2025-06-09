@@ -1,9 +1,15 @@
 
 # Metodologia
 
-<span style="color:red">Pré-requisitos: <a href="02-Especificacao.md"> Especificação do projeto</a></span>
+Utilizamos ferramentas que facilitam a organização e o controle de versões:
 
-Descreva aqui a metodologia de trabalho do grupo para abordar o problema. Inclua definições sobre os ambientes de trabalho utilizados pela equipe para desenvolver o projeto. Isso abrange a relação dos ambientes utilizados, a estrutura para a gestão do código-fonte, além da definição do processo e das ferramentas por meio dos quais a equipe se organiza (gestão de equipes).
+GitHub: Armazenamento do código fonte e documentos do projeto. Utilizamos GitHub Projects para o controle de tarefas e progresso.
+
+Figma: Criação do design da interface.
+
+Trabalhamos com reuniões semanais em sala de aula onde aproveitamos o momento presencial para alinhar os próximos passos, além disso, temos a interação diária via WhatsApp para acompanhamento e ajustes rápidos.
+
+O objetivo é minimizar retrabalho e garantir alinhamento entre todos do grupo.
 
 
 ## Controle de versão
@@ -26,57 +32,128 @@ Quanto à gerência de issues, o projeto adota a seguinte convenção para etiqu
 
 Discuta como a configuração do projeto foi feita na ferramenta de versionamento escolhida. Exponha como a gestão de tags, merges, commits e branches é realizada. Discuta também como a gestão de issues foi feita.
 
-> **Links úteis**:
-> - [Tutorial GitHub](https://guides.github.com/activities/hello-world/)
-> - [Git e GitHub](https://www.youtube.com/playlist?list=PLHz_AreHm4dm7ZULPAmadvNhH6vk9oNZA)
-> - [Comparando fluxos de trabalho](https://www.atlassian.com/br/git/tutorials/comparing-workflows)
-> - [Understanding the GitHub flow](https://guides.github.com/introduction/flow/)
-> - [The gitflow workflow - in less than 5 mins](https://www.youtube.com/watch?v=1SXpE08hvGs)
 
 ## Planejamento do projeto
 
 ###  Divisão de papéis
 
-> Apresente a divisão de papéis entre os membros do grupo em cada Sprint. O desejável é que, em cada Sprint, o aluno assuma papéis diferentes na equipe. Siga o modelo do exemplo abaixo:
-
 #### Sprint 1
-- _Scrum master_: AlunaX
-- Protótipos: AlunoY
-- Testes: AlunoK
-- Documentação: AlunaZ
+- _Scrum master_: Camila de Paula Rodrigues e Thiago Lacerda Santos Barbosa;
+- _Testes_: Walisson Ribeiro da Silva e Bianca Marques Teixeira;
+- _Documentação_: Letícia Rodrigues Batista e Victoria Gonçalves da Silva.
 
 #### Sprint 2
-- _Scrum master_: AlunaY
-- Desenvolvedor _front-end_: AlunoX
-- Desenvolvedor _back-end_: AlunoK
-- Testes: AlunaZ
+- _Scrum Master_: Walisson Ribeiro da Silva; 
+- _Modelagem (Diagrama)_: Bianca Marques Teixeira, Thiago Lacerda Santos Barbosa e Victória Gonçalves da Silva;
+- _Documentação_: Victória Gonçalves da Silva e Bianca Marques Teixeira;
+- _Product Owner_: Letícia Rodrigues Batista, Camila de Paula Rodrigues e Thiago Lacerda Santos Barbosa.
 
+#### Sprint 3
+- _Protótipo e interface_: Camila de Paula Rodrigues, Thiago Lacerda Santos Barbosa e Letícia Rodrigues Batista;
+- _Configuração do Banco de dados e tecnologias_: Victoria Gonçalves da Silva e Walisson Ribeiro da Silva;
+- _Pesquisa de template padrão do projeto_: Bianca Marques Teixeira.
+
+#### Sprint 4
+- _Back-end_: Bianca Marques Teixeira e Letícia Rodrigues Batista;
+- _Front-end_: Victoria Gonçalves da Silva Camila de Paula Rodrigues e Thiago Lacerda Santos Barbosa;
+- _Estrutura de dados Banco de Dados_: Walisson Ribeiro da Silva.
+  
 ###  Quadro de tarefas
 
-> Apresente a divisão de tarefas entre os membros do grupo e o acompanhamento da execução, conforme o exemplo abaixo.
-
 #### Sprint 1
 
-Atualizado em: 21/04/2024
+Atualizado em: 16/03/2025
 
 | Responsável   | Tarefa/Requisito | Iniciado em    | Prazo      | Status | Terminado em    |
 | :----         |    :----         |      :----:    | :----:     | :----: | :----:          |
-| AlunaX        | Introdução | 01/02/2024     | 07/02/2024 | ✔️    | 05/02/2024      |
-| AlunaZ        | Objetivos    | 03/02/2024     | 10/02/2024 | 📝    |                 |
-| AlunoY        | Histórias de usuário  | 01/01/2024     | 07/01/2005 | ⌛     |                 |
-| AlunoK        | Personas 1  |    01/01/2024        | 12/02/2005 | ❌    |       |
+| Bianca M.      | Objetivos | 25/02/2025     | 25/02/2025 | ✔️    | 25/02/2025      |
+| Bianca M.    | Preencher README    | 25/02/2025    | 25/02/2025 | ✔️   | 25/02/2025  |
+| Bianca M.    | Justificativa  | 26/02/2025     | 26/02/2025 | ✔️    |  26/02/2025  |
+| Bianca M.     | Público Alvo  |    27/02/2025        | 28/02/2025  | ✔️   | 27/02/2025      |
+| Bianca M.  | Organizar o projeto  |    27/02/2025       | 28/02/2025 | ✔️   |   27/02/2025     |
+| Bianca M.   | Protótipo |    27/02/2025     | 05/03/2025 | ✔️    |    12/03/2025 |
+| Victória G.        | Diagrama de caso de uso  |    06/03/2025        | 17/03/2025 | ✔️    |    14/03/2025   |
+| Victória G.        | Dcumentação do diagrama de caso de uso  |    06/03/2025        | 17/03/2025 | ✔️    |    14/03/2025   |
+| Camila P     | Preenchimento de todas as Personas |   16/03/2025    |  16/03/2025  | ✔️    |     16/03/2025    |
+| Camila P      | Preenchimento de Requisitos Funcionais e Não Funcionais |   16/03/2025    |  16/03/2025  | ✔️    |     16/03/2025    |
+| Camila P       | Preenchimento das duas últimas referências |   16/03/2025    |  16/03/2025  | ✔️    |     16/03/2025    |
+| Thiago L.      | Preenchimento das histórias de usuário |   16/03/2025    |  16/03/2025  | ✔️    |     16/03/2025    |
+| Thiago L.      | Preenchimento das restrições |   16/03/2025    |  16/03/2025  | ✔️    |     16/03/2025    |
+| Letícia R.     | Introdução |   15/03/2025    |  15/03/2025  | ✔️    |     15/03/2025    |
+| Letícia R.     | Problema |   15/03/2025    |  15/03/2025  | ✔️    |     15/03/2025    |
+| Letícia R.     | Responder 8 perguntas |   15/03/2025    |  16/03/2025  | ✔️    |     16/03/2025    |
+| Letícia R.     | Slides |   15/03/2025    |  16/03/2025  | ✔️    |     16/03/2025    |
+| Walisson R.     | Clientes |   15/03/2025    |  16/03/2025  | ✔️    |     16/03/2025    |
 
 #### Sprint 2
 
-Atualizado em: 21/04/2024
+Atualizado em: 06/04/2025
 
 | Responsável   | Tarefa/Requisito | Iniciado em    | Prazo      | Status | Terminado em    |
 | :----         |    :----         |      :----:    | :----:     | :----: | :----:          |
-| AlunaX        | Página inicial   | 01/02/2024     | 07/03/2024 | ✔️    | 05/02/2024      |
-| AlunaZ        | CSS unificado    | 03/02/2024     | 10/03/2024 | 📝    |                 |
-| AlunoY        | Página de login  | 01/02/2024     | 07/03/2024 | ⌛     |                 |
-| AlunoK        | Script de login  |  01/01/2024    | 12/03/2024 | ❌    |       |
+| Bianca M.      | Diagrama Processo 1 | 24/03/2025    | 24/03/2025 | ✔️    | 24/03/2025     |
+| Bianca M.      | Diagrama Digital - Processo 1 TO BE  | 30/03/2025    | 31/03/2025 | ✔️    | 31/03/2025     |
+| Bianca M.      | Editar Diagrama  | 01/04/2025    | 01/04/2025 | ✔️    | 01/04/2025     |
+| Bianca M.        | Processo 1 - Modelagem   | 01/04/2025     | 03/04/2025  | ✔️    |    04/04/2025             |
+| Bianca M.       | Tabela de indicadores  | 03/04/2025     | 05/04/2025 | ✔️    | 03/04/2025|
+| Bianca M.        | Documentação word |  05/04/2025   | 05/04/2025| ✔️    |   01/04/2025      |
+| Victória G.        | Diagrama as is processo 1  |  24/03/2025    | 05/04/2025|  ✔️   |    01/04/2025   |
+| Victória G.        | Modelagem processo 1 - Detalhamento das atividades  |  03/04/2025    | 05/04/2025 |   ✔️   |    04/04/2025   |
+| Letícia R.        | Slides  |  03/03/2025    | 05/04/2025 | ✔️    |   05/04/2025    |
+| Letícia R.        | Atualizar tarefas no Kanban  |  06/04/2025    | 07/04/2025 | ✔️    |   07/04/2025    |
+| Letícia R.        | Preencher CITATION  |  07/04/2025    | 07/04/2025 | ✔️    |   07/04/2025    |
+| Letícia R.     | Presencial - Visita na empresa |  05/04/2025    | 05/04/2025 | ✔️    |   05/04/2025    |
+| Camila P     | Presencial - Ir à farmácia e conversar com stakeholder principal |  05/04/2025    | 05/04/2025 | ✔️    |   05/04/2025    |
+| Camila P      | Presencial - Assinatura do responsável pela empresa na carta de apresentação |  05/04/2025    | 05/04/2025 | ✔️    |   05/04/2025    |
+| Camila P     | Github - Modelagem da situação atual (Modelagem AS IS) |  05/04/2025    | 05/04/2025 | ✔️    |   05/04/2025    |
+| Camila P      | Github - Descrição geral da proposta (Modelagem TO BE) |  05/04/2025    | 05/04/2025 | ✔️    |   05/04/2025    |
+| Camila P      | Github - Metodologia |  05/04/2025    | 05/04/2025 | ✔️    |   05/04/2025    
+| Camila P       | Documentação Word - 3.0 |  05/04/2025    | 05/04/2025 | ✔️    |   05/04/2025    |
+| Camila P      | Documentação Word - 3.1 |  05/04/2025    | 05/04/2025 | ✔️    |   05/04/2025    |
+| Camila P     | Documentação Word - 3.2 |  05/04/2025    | 05/04/2025 | ✔️    |   05/04/2025    |
+| Thiago L.      | Diagrama Digital - Processo 2 TO BE  | 30/03/2025    | 31/03/2025 | ✔️    | 31/03/2025     |
+| Thiago L.      | Diagrama Digital - Processo 2 AS IS  | 30/03/2025    | 31/03/2025 | ✔️    | 31/03/2025     |
+| Thiago L.      | Editar Diagrama  | 01/04/2025    | 01/04/2025 | ✔️    | 01/04/2025     |
+| Thiago L.      | Processo 2 - Modelagem   | 01/04/2025     | 04/04/2025  | ✔️    |    04/04/2025             |
+| Thiago L.      | Ir à farmácia e conversar com stakeholder principal |  05/04/2025    | 05/04/2025 | ✔️    |   05/04/2025    |
+| Thiago L       | Documentação Word - 3.3 |  05/04/2025    | 05/04/2025 | ✔️    |   05/04/2025    |
 
+
+#### Sprint 3
+
+Atualizado em: 11/05/2025
+
+| Responsável   | Tarefa/Requisito | Iniciado em    | Prazo      | Status | Terminado em    |
+| :----         |    :----         |      :----:    | :----:     | :----: | :----:          |
+| Bianca M.      | 06 - Template Padrão - Identidade visual | 10/04/2025   | 20/04/2025 | ✔️    | 14/04/2025   |
+| Bianca M.      | 06 - Template Padrão - Paleta de Cores| 10/04/2025   | 20/04/2025 | ✔️    | 24/04/2025   |
+| Bianca M.      | 06 - Template Padrão - Tipografia | 10/04/2025   | 20/04/2025 | ✔️    | 14/04/2025   |
+| Bianca M.      | 06 - Template Padrão - Logotipo da Aplicação | 10/04/2025   | 20/04/2025 | ✔️    | 24/04/2025   |
+| Bianca M.      | 06 - Template Padrão - Iconografia | 23/04/2025   | 24/04/2025 | ✔️    | 23/04/2025    |
+| Bianca M.      | 06 - Template Padrão - Layout | 25/04/2025  | 20/04/2025 | ✔️    | 25/04/2025   |
+| Bianca M.      | 06 - Template Padrão - Aspectos de Responsividade | 26/04/2025  | 30/04/2025 | ✔️   | 26/04/2025  |
+|  Bianca M.     | 07 - Arquitetura Solução - (DER) em notação Peter Chen |  03/05/2025   | 05/05/2025 |  ✔️   |   03/05/2025  |
+|   Bianca M.    | 07 - Arquitetura Solução - Modelo físico| 03/05/2025 | 05/05/2025 |  ✔️   |  03/05/2025 |
+|  Bianca M.     | Documentação - Projeto do banco de dados |   03/05/2025 |03/05/2025 |   ✔️  |  03/05/2025  |
+|  Victória G.     | 07 - Arquitetura Solução - Diagrama de classes |   05/05/2025 |11/05/2025 |   ✔️  |  05/05/2025  |
+|  Victória G.     | 07 - Arquitetura Solução - Tecnologias utilizadas |   02/05/2025 |11/05/2025 |   ✔️  |  05/05/2025  |
+|  Victória G.     | 07 - Arquitetura Solução - Qualidade de software |   02/05/2025 |11/05/2025 |   ✔️  |  05/05/2025  |
+|   Walisson R.   | 07 - Arquitetura Solução - Esquema relacional |  06/05/2025  | 11/05/2025 | ✔️ |  07/05/2025  |
+|   Camila P.   | Protótipo |  06/04/2025  | 11/05/2025 | ✔️ |  10/05/2025  |
+|   Letícia R.   | Protótipo |  06/04/2025  | 11/05/2025 | ✔️ |  10/05/2025  |
+|   Letícia R.   | Slides |  09/04/2025  | 11/05/2025 | ✔️ |  10/05/2025  |
+|   Letícia R.   | 4.1 e 4.1.1 documentação APC |  06/04/2025  | 11/05/2025 | ✔️ |  05/05/2025  |
+|   Thiago L.   | Protótipação das telas |  06/04/2025  | 11/05/2025 | ✔️ |  10/05/2025  |
+|   Thiago L.   | Mapa de jornada do usuário |  06/04/2025  | 11/05/2025 | ✔️ |  10/05/2025  |
+|   Thiago L.   | Wireframes |  06/04/2025  | 11/05/2025 | ✔️ |  10/05/2025  |
+
+
+#### Sprint 4
+
+Atualizado em: 27/05/2025
+| Responsável   | Tarefa/Requisito | Iniciado em    | Prazo      | Status | Terminado em    |
+| :----         |    :----         |      :----:    | :----:     | :----: | :----:          |
+| Bianca M.     | Criação da API |   29/05/2025    |  08/06/2025 | 📝    |     -    |
 
 Legenda:
 - ✔️: terminado
@@ -85,22 +162,11 @@ Legenda:
 - ❌: não iniciado
 
 
-> **Links úteis**:
-> - [11 passos essenciais para implantar Scrum no seu projeto](https://mindmaster.com.br/scrum-11-passos/)
-> - [Scrum em 9 minutos](https://www.youtube.com/watch?v=XfvQWnRgxG0)
-> - [Os papéis do Scrum e a verdade sobre cargos nessa técnica](https://www.atlassian.com/br/agile/scrum/roles)
 
 ### Processo
 
 Coloque informações sobre detalhes da implementação do Scrum seguido pelo grupo. O grupo deverá fazer uso do recurso de gerenciamento de projeto oferecido pelo GitHub, que permite acompanhar o andamento do projeto, a execução das tarefas e o status de desenvolvimento da solução.
  
-> **Links úteis**:
-> - [Planejamento e gestão ágil de projetos](https://pucminas.instructure.com/courses/87878/pages/unidade-2-tema-2-utilizacao-de-ferramentas-para-controle-de-versoes-de-software)
-> - [Sobre quadros de projeto](https://docs.github.com/pt/issues/organizing-your-work-with-project-boards/managing-project-boards/about-project-boards)
-> - [Project management, made simple](https://github.com/features/project-management/)
-> - [Como criar backlogs no GitHub](https://www.youtube.com/watch?v=RXEy6CFu9Hk)
-> - [Tutorial slack](https://slack.com/intl/en-br/)
-
 
 ## Relação de ambientes de trabalho
 
@@ -108,15 +174,11 @@ Os artefatos do projeto são desenvolvidos a partir de diversas plataformas. Tod
 
 ### Ferramentas
 
-Liste todas as ferramentas que foram empregadas no projeto, justificando a escolha delas, sempre que possível.
-
-Exemplo: os artefatos do projeto são desenvolvidos a partir de diversas plataformas e a relação dos ambientes com seu respectivo propósito é apresentada na tabela que se segue.
-
 | Ambiente                            | Plataforma                         | Link de acesso                         |
 |-------------------------------------|------------------------------------|----------------------------------------|
-| Repositório de código fonte         | GitHub                             | http://....                            |
-| Documentos do projeto               | GitHub                             | http://....                            |
-| Projeto de interface                | Figma                              | http://....                            |
-| Gerenciamento do projeto            | GitHub Projects                    | http://....                            |
+| Repositório de código fonte         | GitHub                             | https://github.com/ICEI-PUC-Minas-PBE-ADS-SI/2025-1-p5-tias-projeto-eco-farma.git |
+| Documentos do projeto               | GitHub                             | https://github.com/ICEI-PUC-Minas-PBE-ADS-SI/2025-1-p5-tias-projeto-eco-farma/tree/main/docs |
+| Projeto de interface                | Figma                              | https://www.figma.com/design/6BmtSgnISOiSBeITbnYzIf/TIAS---ECOFARMA?node-id=0-1&p=f&t=9W10KkF089SChMwX-0 |
+| Gerenciamento do projeto            | GitHub Projects                    | https://github.com/orgs/ICEI-PUC-Minas-PBE-ADS-SI/projects/24                          |
 | Hospedagem                          | Vercel                             | http://....                            |
  
