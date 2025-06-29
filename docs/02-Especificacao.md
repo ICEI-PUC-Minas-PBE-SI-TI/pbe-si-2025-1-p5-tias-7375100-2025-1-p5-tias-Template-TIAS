@@ -2,43 +2,74 @@
 
 <span style="color:red">Pré-requisitos: <a href="01-Contexto.md"> Documentação de contexto</a></span>
 
-Definição do problema e ideia de solução a partir da perspectiva do usuário. É composta pela definição do  diagrama de personas, histórias de usuários, requisitos funcionais e não funcionais além das restrições do projeto.
+Esta seção apresenta a especificação detalhada do projeto para a sorveteria "Ice Delícias". A definição do problema e a solução proposta são descritas a partir da perspectiva dos usuários.
 
-Apresente uma visão geral do que será abordado nesta parte do documento, enumerando as técnicas e/ou ferramentas utilizadas para realizar a especificações do projeto.
+Os principais elementos abordados incluem:
+
+- Definição de personas
+- Histórias de usuários
+- Requisitos funcionais e não funcionais
+- Restrições do projeto
+- Diagrama de casos de uso
 
 ## Personas
 
-Exemplo: _Pedro Paulo tem 26 anos, é arquiteto recém-formado e autônomo. Pensa em se desenvolver profissionalmente por meio de um mestrado fora do país, pois adora viajar, é solteiro e sempre quis fazer um intercâmbio. Está buscando uma agência que o ajude a encontrar universidades na Europa que aceitem alunos estrangeiros._
+1- Carla Martins
 
-Enumere e detalhe as personas da sua solução. Para tanto, baseie-se tanto nos documentos disponibilizados na disciplina e/ou nos seguintes links:
+Idade: 35 anos
 
-> **Links úteis**:
-> - [Rock content](https://rockcontent.com/blog/personas/)
-> - [Hotmart](https://blog.hotmart.com/pt-br/como-criar-persona-negocio/)
-> - [O que é persona?](https://resultadosdigitais.com.br/blog/persona-o-que-e/)
-> - [Persona x público-alvo](https://flammo.com.br/blog/persona-e-publico-alvo-qual-a-diferenca/)
-> - [Mapa de empatia](https://resultadosdigitais.com.br/blog/mapa-da-empatia/)
-> - [Mapa de stalkeholders](https://www.racecomunicacao.com.br/blog/como-fazer-o-mapeamento-de-stakeholders/)
->
-Lembre-se que você deve ser enumerar e descrever precisamente e personalizada todos os clientes ideais que sua solução almeja.
+Profissão: Proprietária da sorveteria "Ice Delícias"
+
+Perfil: Carla administra a sorveteria há 10 anos e deseja melhorar a eficiência operacional, reduzir desperdícios e adotar práticas sustentáveis.
+
+Necessidades: Melhorar o controle financeiro e de estoque, reduzir custos e adotar práticas ecológicas.
+
+2- João Silva
+
+Idade: 28 anos
+
+Profissão: Gerente da sorveteria
+
+Perfil: Responsável pelo estoque e organização financeira. Utiliza sistemas básicos para registrar insumos, mas sente dificuldades em manter um controle preciso.
+
+Necessidades: Um sistema eficiente para gerenciamento de estoque e finanças.
+
+3- Ana Oliveira
+
+Idade: 22 anos
+
+Profissão: Atendente
+
+Perfil: Trabalha na sorveteria e precisa registrar vendas e acompanhar o estoque.
+
+Necessidades: Interface simples para registrar produtos vendidos e visualizar estoque.
+
+4- Clientes da Sorveteria
+
+Perfil: Frequentam a sorveteria regularmente.
+
+Necessidades: Informações sobre promoções e incentivos à reciclagem.
+
+### Diagrama
+
+![Diagrama de personas](./images/personas.png "Personas")
 
 ## Histórias de usuários
 
 Com base na análise das personas, foram identificadas as seguintes histórias de usuários:
 
-|EU COMO... `PERSONA`| QUERO/PRECISO ... `FUNCIONALIDADE` |PARA ... `MOTIVO/VALOR`                 |
-|--------------------|------------------------------------|----------------------------------------|
-|Usuário do sistema  | Registrar minhas tarefas           | Não esquecer de fazê-las               |
-|Administrador       | Alterar permissões                 | Permitir que possam administrar contas |
-
-Apresente aqui as histórias de usuários que são relevantes para o projeto da sua solução. As histórias de usuários consistem em uma ferramenta poderosa para a compreensão e elicitação dos requisitos funcionais e não funcionais da sua aplicação. Se possível, agrupe as histórias de usuários por contexto, para facilitar consultas recorrentes a esta parte do documento.
-
-> **Links úteis**:
-> - [Histórias de usuários com exemplos e template](https://www.atlassian.com/br/agile/project-management/user-stories)
-> - [Como escrever boas histórias de usuário (user stories)](https://medium.com/vertice/como-escrever-boas-users-stories-hist%C3%B3rias-de-usu%C3%A1rios-b29c75043fac)
-> - [User stories: requisitos que humanos entendem](https://www.luiztools.com.br/post/user-stories-descricao-de-requisitos-que-humanos-entendem/)
-> - [Histórias de usuários: mais exemplos](https://www.reqview.com/doc/user-stories-example.html)
-> - [9 common user story mistakes](https://airfocus.com/blog/user-story-mistakes/)
+| EU COMO... `PERSONA`   | QUERO/PRECISO ... `FUNCIONALIDADE`                  | PARA ... `MOTIVO/VALOR`                                              |
+|------------------------|-----------------------------------------------------|----------------------------------------------------------------------|
+| **Administrador**      | Alterar permissões                                  | Permitir que outros administrem                                      |
+| **Administrador**      | Cadastrar insumos no sistema                        | Controlar melhor o estoque                                           |
+| **Administrador**      | Cadastrar produtos no sistema                       | Apoiar funcionários no registro de vendas                            |
+| **Administrador**      | Excluir usuários no sistema                         | Tornar o acesso de ex-funcionários inacessíveis                      |
+| **Administrador**      | Gerar relatórios de vendas                          | Identificar pontos fortes e elaborar melhorias                       |
+| **Administrador**      | Realizar cadastro de novos usuários                 | Permitir acesso ao sistema a novos funcionários                      |
+| **Funcionário**        | Alterar informações de vendas de produtos           | Corrigir possíveis erros após registrar vendas                       |
+| **Funcionário**        | Cadastrar clientes                                  | Rastrear maiores consumidores e conceder descontos                   |
+| **Funcionário**        | Registrar entrada e saída de insumos                | Manter controle atualizado                                           |
+| **Funcionário**        | Registrar vendas de produtos                        | Obter rastreabilidade da saída de produtos e registro dos lucros     |
 
 ## Requisitos
 
@@ -46,10 +77,26 @@ As tabelas a seguir apresentam os requisitos funcionais e não funcionais que de
 
 ### Requisitos funcionais
 
-|ID    | Descrição do Requisito  | Prioridade |
-|------|-----------------------------------------|----|
-|RF-001| Permitir que o usuário cadastre tarefas | ALTA | 
-|RF-002| Emitir um relatório de tarefas no mês   | MÉDIA |
+| ID     | Descrição do Requisito  | Prioridade |
+|--------|-----------------------------------------|---------|
+| RF-001 | Permitir o cadastro, edição e exclusão de insumos no estoque | ALTA |
+| RF-002 | Registrar a entrada e saída de insumos no estoque | ALTA |
+| RF-003 | Gerar alertas automáticos para insumos próximos do vencimento | ALTA |
+| RF-004 | Permitir o registro de receitas e despesas da sorveteria | ALTA |
+| RF-005 | Categorizar os gastos para análise financeira detalhada | ALTA |
+| RF-006 | Gerar relatórios financeiros para auxiliar na tomada de decisões | ALTA |
+| RF-007 | Permitir o cadastro e gerenciamento de usuários com diferentes níveis de acesso | ALTA |
+| RF-008 | Permitir que funcionários registrem movimentações de estoque sem acesso a configurações administrativas | ALTA |
+| RF-009 | Enviar notificações sobre estoque baixo e produtos vencendo | ALTA |
+| RF-010 | Monitorar em tempo real a quantidade de insumos disponíveis | MÉDIA |
+| RF-011 | Fornecer relatórios sobre o desperdício de insumos ao longo do tempo | MÉDIA |
+| RF-012 | Emitir alertas sobre despesas excessivas ou fora do padrão | MÉDIA |
+| RF-013 | Permitir a definição de metas financeiras para controle do orçamento | MÉDIA |
+| RF-014 | Fornecer métricas e indicadores sobre o impacto ambiental da sorveteria | MÉDIA |
+| RF-015 | Permitir o cadastro de práticas sustentáveis adotadas pela empresa | MÉDIA |
+| RF-016 | Gerar relatórios periódicos sobre controle de estoque, desempenho financeiro e práticas sustentáveis | MÉDIA |
+
+
 
 ### Requisitos não funcionais
 
@@ -57,24 +104,8 @@ As tabelas a seguir apresentam os requisitos funcionais e não funcionais que de
 |-------|-------------------------|----|
 |RNF-001| O sistema deve ser responsivo para rodar em dispositivos móveis | MÉDIA | 
 |RNF-002| Deve processar as requisições do usuário em no máximo 3 segundos |  BAIXA | 
-
-Com base nas histórias de usuários, enumere os requisitos da sua solução. Classifique esses requisitos em dois grupos:
-
-- [Requisitos funcionais
- (RF)](https://pt.wikipedia.org/wiki/Requisito_funcional):
- correspondem a uma funcionalidade que deve estar presente na
-  plataforma (ex: cadastro de usuário).
-- [Requisitos não funcionais
-  (RNF)](https://pt.wikipedia.org/wiki/Requisito_n%C3%A3o_funcional):
-  correspondem a uma característica técnica, seja de usabilidade,
-  desempenho, confiabilidade, segurança ou outro (ex: suporte a
-  dispositivos iOS e Android).
-
-Lembre-se de que cada requisito deve corresponder a uma e somente uma característica-alvo da sua solução. Além disso, certifique-se de que todos os aspectos capturados nas histórias de usuários foram cobertos.
-
-> **Links úteis**:
-> - [O que são requisitos funcionais e requisitos não funcionais?](https://codificar.com.br/requisitos-funcionais-nao-funcionais/)
-> - [Entenda o que são requisitos de software, a diferença entre requisito funcional e não funcional, e como identificar e documentar cada um deles](https://analisederequisitos.com.br/requisitos-funcionais-e-requisitos-nao-funcionais-o-que-sao/)
+|RNF-003| O sistema deve permitir múltiplos acessos simultâneos sem perda de desempenho |  ALTA | 
+|RNF-004| Os dados financeiros e de estoque devem ser armazenados com segurança e criptografia |  ALTA | 
 
 ## Restrições
 
@@ -84,18 +115,14 @@ O projeto está restrito aos itens apresentados na tabela a seguir.
 
 |ID| Restrição                                             |
 |--|-------------------------------------------------------|
-|001| O projeto deverá ser entregue até o final do semestre |
-|002| O custo total do projeto não deve exceder o orçamento definido       |
+|001| O sistema deve funcionar em navegadores modernos (Chrome, Firefox, Edge), sem necessidade de instalação de software adicional. |
+|002| A implementação deve ser concluída dentro do período letivo definido para a disciplina.      |
+|003| O sistema deve ser desenvolvido utilizando tecnologias acessíveis e de fácil manutenção pela equipe.      |
+|004| O banco de dados deve ser compatível com soluções gratuitas ou de baixo custo para viabilizar a implantação no cliente.      |
+|005| As funcionalidades devem priorizar a simplicidade e usabilidade, garantindo que os funcionários da sorveteria consigam operar o sistema sem necessidade de treinamento avançado |
 
 ## Diagrama de casos de uso
 
 O diagrama de casos de uso é o próximo passo após a elicitação de requisitos. Ele utiliza um modelo gráfico e uma tabela com as descrições sucintas dos casos de uso e dos atores. O diagrama contempla a fronteira do sistema e o detalhamento dos requisitos funcionais, com a indicação dos atores, casos de uso e seus relacionamentos.
 
-As referências abaixo irão auxiliá-lo na geração do artefato “diagrama de casos de uso”.
-
-> **Links úteis**:
-> - [Criando casos de uso](https://www.ibm.com/docs/pt-br/engineering-lifecycle-management-suite/design-rhapsody/10.0?topic=cases-creating-use)
-> - [Como criar diagrama de caso de uso: tutorial passo a passo](https://gitmind.com/pt/fazer-diagrama-de-caso-uso.html/)
-> - [Lucidchart](https://www.lucidchart.com/)
-> - [Astah](https://astah.net/)
-> - [Diagrams](https://app.diagrams.net/)
+![Diagrama de casos de uso](./images/casos_de_uso.png "Casos de Uso")

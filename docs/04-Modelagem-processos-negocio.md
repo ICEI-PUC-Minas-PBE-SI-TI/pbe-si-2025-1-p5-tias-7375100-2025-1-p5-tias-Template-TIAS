@@ -2,29 +2,81 @@
 
 <span style="color:red">Pré-requisitos: <a href="02-Especificacao.md"> Especificação do projeto</a></span>
 
-> **Links úteis**:
-> - [Modelagem de processos AS-IS x TO-BE](https://dheka.com.br/modelagem-as-is-to-be/)
-> - [20 dicas práticas de modelagem de processos](https://dheka.com.br/20-dicas-praticas-de-modelagem-de-processos/)
-
 ## Modelagem da situação atual (Modelagem AS IS)
 
-Apresente uma descrição textual de como os sistemas atuais resolvem o problema que seu projeto se propõe a resolver. Caso sua proposta seja inovadora e não existam processos claramente definidos, apresente como as tarefas que seu sistema pretende implementar são executadas atualmente, mesmo que não se utilize tecnologia computacional.
+Os processos descritos a seguir representam o funcionamento atual da sorveteria Ice Delícias, com foco nas atividades de Descarte de Embalagens e Controle de Validade dos Produtos. Atualmente, essas tarefas são realizadas manualmente, sem o apoio de um sistema automatizado, o que as torna suscetíveis a falhas humanas, retrabalho e baixa eficiência operacional.
 
-Com o tema do projeto definido, escolham alguns processos no contexto de negócios. Para ilustrar os potenciais ganhos com a automatização, imaginem processos manuais, ineficientes e/ou com muitas idas e vindas, gerando, assim, retrabalho. Colem aqui os modelos dos processos atuais (modelo AS-IS), elaborados com o apoio da ferramenta baseada em BPMN utilizada na disciplina.
+### Descarte de Embalagens
+![Diagramas BioIce - AsIs](https://github.com/user-attachments/assets/47a211f9-7bce-486e-a07a-c223adceea85)
+
+Este processo é inteiramente manual, não há separação eficiente de resíduos recicláveis, o que dificulta a gestão sustentável de descarte e impacta negativamente o meio ambiente.
+
+
+### Controle de Validade
+![Diagramas BioIce - AsIs](https://github.com/user-attachments/assets/7984407f-c2fd-4ef3-8d61-01d67c224059)
+
+A verificação de validade é feita visualmente ou por anotações em papel, o que abre margem para erros e uso indevido de produtos vencidos, afetando a segurança alimentar e a qualidade do atendimento.
 
 ## Descrição geral da proposta (Modelagem TO BE)
 
-Tendo identificado os gargalos dos modelos AS-IS, apresentem uma descrição da proposta de solução, buscando maior eficiência com a introdução da tecnologia. Abordem também os limites dessa solução e seu alinhamento com as estratégias e objetivos do contexto de negócio escolhido.
+A proposta TO-BE tem como objetivo modernizar e automatizar os processos de descarte de embalagens e controle de validade de produtos, utilizando recursos tecnológicos como QR Code, digitalização e automação de verificação. A transformação digital nestes processos visa reduzir falhas humanas, aumentar a rastreabilidade, minimizar perdas e melhorar a eficiência operacional.
 
-Cole aqui os modelos da solução proposta (modelo TO-BE), elaborados com o apoio da ferramenta baseada em BPMN utilizada na disciplina. Cada processo identificado deve ter seu modelo TO-BE específico. Descrevam as oportunidades de melhoria de cada processo da solução proposta.
+A introdução de leitura de QR Codes, verificação automática de validade e sinalizações automatizadas sobre prazos de vencimento são os principais elementos inovadores.
 
-Apresente aqui uma descrição da sua proposta, abordando seus limites e suas ligações com as estratégias e objetivos do negócio. Apresente também as oportunidades de melhoria.
+### Limites da Solução
+
+Apesar dos ganhos em eficiência, a proposta possui limitações:
+
+- Dependência de infraestrutura tecnológica (leitores de QR Code, sistema de verificação);
+- Necessidade de capacitação dos colaboradores para adaptação aos novos processos;
+- Investimento inicial relativamente alto na implantação dos sistemas automatizados;
+- Possível resistência cultural à mudança nos processos tradicionais.
+
+### Alinhamento com Estratégias e Objetivos do Negócio
+
+Essas propostas se alinham diretamente com os seguintes objetivos estratégicos:
+
+- Redução de perdas operacionais (via descarte tardio ou incorreto);
+- Melhoria na conformidade sanitária (controle rigoroso de validade e descarte correto);
+- Otimização de tempo dos colaboradores com a automatização de verificações e processos;
+- Sustentabilidade: melhoria na gestão de resíduos e descarte;
+- Transformação digital, alinhada à inovação e competitividade do setor.
+
+### Descarte de Embalagens
+![Diagramas BioIce - TO BE](https://github.com/user-attachments/assets/8c23417c-1e70-4928-8829-732552f4f53f)
+
+Melhorias propostas:
+- Inclusão de QR Code nas embalagens para escaneamento.
+- Coleta automatizada de informações sobre descarte correto.
+- Separação automatizada de itens para reciclagem ou descarte final.
+- Notificação de problemas na cadeia de descarte para correções proativas.
+
+Impacto:
+- Diminuição de erros no descarte.
+- Melhor controle ambiental e logístico.
+- Informações registradas e rastreáveis.
+
+### Controle de Validade
+![Diagramas BioIce - TO BE (1)](https://github.com/user-attachments/assets/b5eaf3f4-9225-4044-8ae8-b786405b6abf)
+
+Melhorias propostas:
+- Verificação automática de validade dos produtos.
+- Separação automática de itens vencidos e alerta para próximos vencimentos.
+- Armazenamento otimizado de produtos em situação regular.
+- Produção reorganizada de acordo com validade, evitando desperdícios.
+
+Impacto:
+- Redução significativa de perdas por vencimento.
+- Ações proativas com base em alertas.
+- Garantia de que produtos vencidos não serão disponibilizados ao consumidor.
 
 ## Modelagem dos processos
 
-[PROCESSO 1 - Nome do processo](./processes/processo-1-nome-do-processo.md "Detalhamento do processo 1.")
+[PROCESSO 1 - Controle de descarte](./processes/processo-1-Controle-de-Descarte.md "Detalhamento do processo 1.")
 
-[PROCESSO 2 - Nome do processo](./processes/processo-2-nome-do-processo.md "Detalhamento do processo 2.")
+[PROCESSO 2 - Controle de validade](./processes/processo-2-Controle-de-Validade.md "Detalhamento do processo 2.")
+
+
 
 
 ## Indicadores de desempenho
