@@ -74,22 +74,19 @@ onMounted(() => {
 .post-wrapper {
   display: flex;
   justify-content: center;
-  align-items: center;
+  align-items: flex-start;
   min-height: 100vh;
   background-color: #d6f5d6;
-  padding: 3rem 1rem;
-  box-sizing: border-box;
+  padding: 2rem;
 }
 
 .post-box {
-  background-color: #ffffff;
+  background-color: white;
   padding: 2rem;
   border-radius: 16px;
-  box-shadow: 0 6px 24px rgba(0, 0, 0, 0.1);
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
   width: 100%;
-  max-width: 1200px;
-  display: flex;
-  flex-direction: column;
+  max-width: 1100px;
 }
 
 .post-box h1 {
@@ -108,16 +105,16 @@ onMounted(() => {
 
 .post-grid {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  grid-template-columns: repeat(3, 1fr);
   gap: 1.5rem;
 }
 
 .post-card {
-  border: 2px solid #e0e0e0;
+  border: 2px solid #ccc;
   border-radius: 12px;
   padding: 1rem;
-  background-color: #fefefe;
   transition: 0.2s ease;
+  background-color: #fefefe;
 }
 
 .post-card:hover {
@@ -126,7 +123,7 @@ onMounted(() => {
 }
 
 .post-card h2 {
-  font-size: 1.2rem;
+  font-size: 1.1rem;
   color: #006600;
   margin-bottom: 0.5rem;
 }
@@ -144,14 +141,13 @@ onMounted(() => {
 }
 
 .pagination {
-  margin-top: 2.5rem;
+  margin-top: 2rem;
   display: flex;
-  justify-content: center;
-  gap: 1rem;
+  justify-content: space-between;
 }
 
 .pagination button {
-  padding: 0.6rem 1.4rem;
+  padding: 0.6rem 1.2rem;
   background-color: #eee;
   border: none;
   border-radius: 8px;

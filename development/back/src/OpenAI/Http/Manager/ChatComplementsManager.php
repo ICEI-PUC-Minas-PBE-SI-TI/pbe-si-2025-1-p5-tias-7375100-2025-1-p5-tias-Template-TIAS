@@ -1,6 +1,6 @@
 <?php
 
-namespace src\OpenAI\Http\Manager;
+namespace src\OpenAI\Manager;
 
 use Illuminate\Support\Facades\Log;
 use Illuminate\Support\Str;
@@ -18,10 +18,10 @@ class ChatComplementsManager
         protected readonly ChatComplement $chatComplement,
     ) {}
 
-    public function sendChatComplements(string $question,): ?string
+    public function sendChatComplements(string $question, array $existingQuestions): ?string
     {
         try {
-            $this->chatComplement->setQuestionParameters($question);
+            $this->chatComplement->setQuestionParameters($question, $existingQuestions);
             $response = $this->connector->send($this->chatComplement)->json('choices.0.message.content');
 
             if (Str::contains('None', $response, true)) {

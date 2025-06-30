@@ -87,6 +87,6 @@ class AuthController extends Controller
             'quizzesCompleted' => $quizzesCompleted,
             'postsRead' => $postsRead,
             'averageScore' => $averageScore,
-        ]);
-    }
+        ]);
+    }
 }
