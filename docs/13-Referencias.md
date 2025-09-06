@@ -1,19 +1,19 @@
 # Referências
 
-Inclua todas as referências (livros, artigos, sites, etc.) utilizadas no desenvolvimento do trabalho.
+- TOTVS. **BPMN: entenda o que é e como aplicar na gestão industrial**. Disponível em: https://www.totvs.com/blog/gestao-industrial/bpmn/. Acesso em: 05 abr. 2025.
 
-Exemplo:
+- REACT. **Documentação oficial – Guias e API**. Disponível em: https://reactjs.org/docs/getting-started.html. Acesso em: 19 de junho de 2025.
 
-- BENYON, David. **Interação humano-computador**. 2. ed. São Paulo: Pearson Prentice Hall, 2011.
+- NESTJS. **Documentação oficial**. Disponível em: https://docs.nestjs.com/. Acesso em: 19 de junho de 2025.
 
-- CORMEN, Thomas H et al. **Algoritmos:** teoria e prática. 4. ed. Rio de Janeiro: GEN LTC, 2024.
- 
-- ELMASRI, Ramez; NAVATHE, Sham. **Sistemas de banco de dados**. 7. ed. São Paulo: Pearson, c2019.
+- TYPESCRIPT. **Documentação oficial**. Disponível em: https://www.typescriptlang.org/docs/. Acesso em: 22 de junho de 2025.
 
-- RUSSELL, Stuart J.; NORVIG, Peter. **Inteligência artificial:** uma abordagem moderna. 4. ed. Rio de Janeiro, RJ: LTC, 2022.
+- NODE.JS. **Documentação oficial – Guides & API**. Disponível em: https://nodejs.org/en/docs/. Acesso em: 17 de maio de 2025.
 
-- SUTHERLAND, Jeffrey Victor; SUTHERLAND, J. J. **Scrum:** a arte de fazer o dobro do trabalho na metade do tempo. Rio de Janeiro, RJ: Sextante, 2019. 254 p.
+- DOCKER. **Documentação oficial – Engine, CLI e Compose**. Disponível em: https://docs.docker.com/. Acesso em: 20 de maio de 2025.
 
-> **Links úteis**:
-> - [Padrão PUC Minas de normalização ABNT](http://portal.pucminas.br/biblioteca/documentos/GUIA-COMPLETO-ABNT-Elaborar-formatar-trabalho-cientificoNOVO.pdf)
-> - [Formato ABNT](https://www.normastecnicas.com/abnt/)
+- POSTGRESQL. **Documentação oficial – Manual do Usuário**. Disponível em: https://www.postgresql.org/docs/. Acesso em: 02 de junho de 2025.
+
+- VUEJS. **Documentação oficial - Guia**. Disponível em: https://br.vuejs.org/v2/guide. Acesso em: 18 de junho de 2025.
+
+- KELLY, Paul. **Inventory Management 101: How to Optimize Stock Control**. Disponível em: https://www.tradegecko.com/inventory-management/what-is-inventory-management. Acesso em: 20 de junho de 2025.
