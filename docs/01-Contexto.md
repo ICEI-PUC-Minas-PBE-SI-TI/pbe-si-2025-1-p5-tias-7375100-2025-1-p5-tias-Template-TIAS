@@ -1,51 +1,50 @@
 # Introdução
+Devido a crescente preocupação com sustentabilidade e desenvolvimento sustentável na sociedade proveniente de planos de ação e normas de organizações políticas e ambientais, surge a necessidade da existência de sistemas de gestão de consmo e descarte de resíduos em condomínios que concentram um grande número de pessoas. Diante disso, surge a proposta do EcoCondo, um sistema web voltado para a gestão sustentável de condomínios, com foco na coleta seletiva e controle do consumo de água e energia.
 
-Texto descritivo com a visão geral do projeto abordado. Inclui o contexto, o problema, os objetivos, a justificativa e o público-alvo do projeto. Visando contextualizar melhor o projeto e destacar sua importância para a disciplina, que é **extensionista**, acrescente todas as informações relevantes que julgar necessárias.
+
 
 ## Cliente 
-Nesta seção, devem ser apresentadas informações essenciais sobre o cliente (parceiro) para garantir um entendimento mais preciso do projeto como uma iniciativa extensionista.  
+A empresa parceira do projeto ECO Farma é a Drogaria Mais Saúde, localizada na Rua do Rosário, no bairro Angola, em Betim, MG, onde atua há 24 anos. Como uma drogaria comprometida com a saúde e o bem-estar da comunidade, a missão da empresa é oferecer produtos de qualidade e um atendimento humanizado, prezando pela acessibilidade e confiança dos clientes. Seu ramo de atuação engloba a comercialização de medicamentos, produtos de higiene, cosméticos e bem-estar, atendendo a um público diverso. Um dos principais desafios enfrentados pela drogaria é a concorrência com grandes redes de farmácias, como a Drogaria Araújo, a Droga Raia, entre outras, que possuem ampla presença no mercado, maior capacidade de investimento em publicidade e políticas agressivas de preços e descontos. Para se destacar, a Drogaria Mais Saúde busca constantemente inovar e aprimorar seus serviços, oferecendo um atendimento mais próximo e personalizado.
 
-Recomenda-se incluir dados como missão, visão e valores da organização, além de seu ramo de atuação, porte, nicho de mercado e principais desafios enfrentados. Também é relevante fornecer informações sobre sua localização, histórico, impacto social e possíveis demandas específicas. Quanto mais detalhadas forem essas informações, mais embasada será a análise do contexto, permitindo uma abordagem estratégica e alinhada às necessidades do cliente.
 
 ## Problema
-Aqui, a equipe deve fornecer uma descrição detalhada do problema a ser resolvido. Não é o momento adequado para abordar questões técnicas relacionadas ao desenvolvimento da aplicação. O objetivo é compreender e comunicar de maneira precisa qual é o desafio ou necessidade que motiva a criação da aplicação.
+O descarte de medicamentos e embalagens farmacêuticas de forma inadequada é um problema silencioso, mas com grandes repercussões. Resíduos químicos de remédios descartados em lixo doméstico ou no esgoto urbano alcançam rios, lençóis freáticos e até a cadeia alimentar, afetando a saúde da população e o equilíbrio dos ecossistemas. Além dos danos ambientais, essa prática contribui para o surgimento de superbactérias, tornando o tratamento de infecções mais difícil e colocando em risco a eficácia de medicamentos essenciais.
 
-Descreva também o contexto em que essa aplicação será usada, se  houver: empresa, tecnologias, etc. Novamente, descreva apenas o que de fato existir, pois ainda não é a hora de apresentar requisitos detalhados ou projetos.
+Esse cenário reflete a falta de estrutura acessível para que a população realize o descarte correto desses resíduos, somado à carência de campanhas de conscientização e incentivos que estimulem boas práticas. Em paralelo, o transporte de produtos por meios motorizados, amplamente utilizado por farmácias em áreas urbanas, gera um impacto adicional, elevando os níveis de poluição do ar e contribuindo para a crise climática.
 
-O grupo pode optar por fazer uso de ferramentas como Design Thinking, que permite uma visão completa do problema.
+Diante disso, o projeto propõe uma solução inovadora que atua em duas frentes: a criação de pontos de coleta de resíduos farmacêuticos em farmácias parceiras e a implementação de um sistema de entregas sustentáveis, operado por ciclistas. A aplicação será uma plataforma online que conecta consumidores, farmácias e entregadores, proporcionando um ecossistema de logística e descarte mais responsável e ambientalmente consciente.
 
-> **Links úteis**:
-> - [Objetivos, problema de pesquisa e justificativa](https://medium.com/@versioparole/objetivos-problema-de-pesquisa-e-justificativa-c98c8233b9c3)
-> - [Matriz certezas, suposições e dúvidas](https://medium.com/educa%C3%A7%C3%A3o-fora-da-caixa/matriz-certezas-suposi%C3%A7%C3%B5es-e-d%C3%BAvidas-fa2263633655)
-> - [Brainstorming](https://www.euax.com.br/2018/09/brainstorming/)
+O foco do projeto está em ambientes urbanos, onde o consumo de medicamentos é elevado e a produção de resíduos farmacêuticos é constante. A proposta busca transformar a relação da comunidade com o meio ambiente e com a própria saúde, promovendo uma cadeia sustentável que gera benefícios tanto para a população quanto para o setor farmacêutico.
+
 
 ## Objetivos
 
-Aqui, você deve descrever os objetivos do trabalho, indicando que o objetivo geral é desenvolver um software para solucionar o problema apresentado acima.
+O projeto tem como principal objetivo incentivar a reciclagem tanto dos blisters de medicamentos quanto de remédios vencidos, por meio de um sistema de troca que oferece benefícios aos consumidores. As farmácias que atuarem como pontos de coleta poderão ser cadastradas em uma plataforma digital, e os usuários que realizarem o descarte correto desses materiais terão a possibilidade de receber descontos em compras de itens não medicamentosos, como produtos alimentícios, itens de higiene, entre outros.
 
-Além disso, apresente alguns (pelo menos 3) objetivos específicos, dependendo de onde você pretende concentrar sua prática investigativa ou como deseja aprofundar seu trabalho.
- 
-> **Links úteis**:
-> - [Objetivo geral e objetivo específico: como fazer e quais verbos utilizar](https://blog.mettzer.com/diferenca-entre-objetivo-geral-e-objetivo-especifico/)
+Além disso, o projeto propõe tornar o serviço de delivery das farmácias mais sustentável, substituindo os meios de transporte poluentes por ciclistas previamente cadastrados na plataforma. Essa iniciativa busca reduzir o impacto ambiental causado tanto pelo descarte inadequado de resíduos quanto pela logística tradicional de entrega.
+
+Os objetivos específicos incluem:
+
+- Criar uma rede de farmácias parceiras que atuem como pontos de coleta de blisters e medicamentos vencidos;
+
+- Desenvolver uma plataforma digital para conectar consumidores, farmácias e ciclistas entregadores;
+
+- Incentivar a conscientização ambiental sobre o descarte adequado dos resíduos farmacêuticos;
+
+- Reduzir a pegada de carbono associada à entrega de medicamentos e produtos farmacêuticos.
+
 
 ## Justificativa
 
-Descreva a importância ou a motivação para trabalhar com esta aplicação que você escolheu. Indique as razões pelas quais você escolheu seus objetivos específicos ou as razões para aprofundar em certos aspectos do software.
+O descarte inadequado de medicamentos, especialmente de antibióticos, contribui significativamente para o aumento da resistência bacteriana, um problema que afeta diretamente a saúde humana e o meio ambiente. Segundo dados do Ministério da Saúde, a poluição causada por atividades humanas têm um papel significativo no agravamento da resistência antimicrobiana (RAM) no meio ambiente. Em 2019, a resistência bacteriana esteve associada a cerca de 5 milhões de mortes em todo o mundo, sendo que aproximadamente 1,3 milhão dessas mortes foram diretamente causadas pela RAM.
 
-O grupo de trabalho pode fazer uso de questionários, entrevistas e dados estatísticos, que podem ser apresentados, com o objetivo de esclarecer detalhes do problema que será abordado pelo grupo.
+Diante desse cenário preocupante, medidas preventivas como o tratamento adequado de resíduos provenientes de áreas urbanas, atividades agrícolas e processos industriais tornam-se fundamentais para conter a disseminação da resistência microbiana e proteger a saúde pública. O projeto tem como objetivo conscientizar a população sobre a importância do descarte correto desses produtos, evitando a contaminação do solo, da água e dos alimentos. A proposta do delivery ecológico também se destaca como uma alternativa sustentável às entregas motorizadas, reduzindo a emissão de gases prejudiciais à camada de ozônio e ao agravamento do aquecimento global. 
 
-> **Links úteis**:
-> - [Como montar a justificativa](https://guiadamonografia.com.br/como-montar-justificativa-do-tcc/)
+Essa solução, além de ambientalmente responsável, mantém a mesma eficiência logística e ainda apresenta um custo reduzido. O projeto busca ampliar o conhecimento sobre esses temas, que ainda são pouco discutidos, mas que geram impactos significativos na natureza. Com o avanço da tecnologia e o amplo alcance da internet, a plataforma desenvolvida facilitará a disseminação dessas informações, promovendo uma conscientização mais ampla e acessível.
+
 
 ## Público-alvo
 
-Descreva quem serão as pessoas que usarão a sua aplicação indicando os diferentes perfis. O objetivo aqui não é definir quem serão os clientes ou quais serão os papéis dos usuários na aplicação. A ideia é, dentro do possível, conhecer um pouco mais sobre o perfil dos usuários: conhecimentos prévios, relação com a tecnologia, relações
-hierárquicas, etc.
+O público-alvo do projeto abrange pessoas de 20 a 65 anos, com um propósito amplo e inclusivo. O serviço é ideal para consumidores que buscam economia em produtos de higiene, cuidados com a pele, maquiagem e unhas, além de atender aqueles com foco na saúde, por meio de descontos em suplementos.
 
-Adicione informações sobre o público-alvo por meio de uma descrição textual, diagramas de personas e mapa de stakeholders.
-
-> **Links úteis**:
-> - [Público-alvo](https://blog.hotmart.com/pt-br/publico-alvo/)
-> - [Como definir o público-alvo](https://exame.com/pme/5-dicas-essenciais-para-definir-o-publico-alvo-do-seu-negocio/)
-> - [Público-alvo: o que é, tipos, como definir seu público e exemplos](https://klickpages.com.br/blog/publico-alvo-o-que-e/)
-> - [Qual a diferença entre público-alvo e persona?](https://rockcontent.com/blog/diferenca-publico-alvo-e-persona/)
+Também é direcionado a indivíduos que fazem uso contínuo de medicamentos, bem como a familiares e cuidadores responsáveis pela compra e pelo descarte seguro desses produtos. Ao englobar um público diversificado, o projeto contribui para a geração de uma demanda que auxilia as farmácias na conscientização sobre o descarte correto de resíduos, demonstrando que essa prática sustentável pode gerar benefícios para todos.
